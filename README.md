@@ -29,13 +29,6 @@ This project is a 30-day end-to-end data analytics study on Superstore sales dat
 3. **Grow order volume in lower-order regions:** Focus on order count and repeat purchases in regions like the South.
 4. **Plan ahead for Q4:** Prepare inventory and discount rules before peak-season demand arrives.
 
-## Repository Contents
-- `README.md` — Project overview, findings, and recommendations
-- `notebooks/` or `scripts/` — Python analysis notebooks and scripts
-- `sql/` — SQL queries used for data checks and summaries
-- `data/Analysis_Ready_Superstore.csv` — Cleaned dataset used for analysis and reporting (if approved for upload)
-- `dashboard/` — Power BI dashboard file (`.pbix`) and dashboard screenshot(s)
-- `report/` and `presentation/` — Final project report (up to 10 pages) and presentation deck (5–7 slides)
 
 ## How to View the Project
 1. Open the Python notebooks/scripts or SQL files to review the data checks and summary metrics.
