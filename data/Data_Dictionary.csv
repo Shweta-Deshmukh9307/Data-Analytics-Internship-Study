@@ -1,0 +1,22 @@
+Column_Name,Data_Type,Description
+Row ID,int64,Unique row identification number
+Order ID,str,Unique order identification number
+Order Date,datetime64[us],Date when the order was placed
+Ship Date,datetime64[us],Date when the order was shipped
+Ship Mode,str,Shipping method used for delivery
+Customer ID,str,Unique customer identification number
+Customer Name,str,Name of the customer
+Segment,str,Customer segment such as Consumer or Corporate
+Country,str,Country where the order was placed
+City,str,City of the customer
+State,str,State of the customer
+Postal Code,int64,Postal code of the location
+Region,str,Geographical region of the order
+Product ID,str,Unique product identification number
+Category,str,Main product category
+Sub-Category,str,Product sub-category
+Product Name,str,Name of the product
+Sales,float64,Sales revenue generated
+Quantity,int64,Number of product units ordered
+Discount,float64,Discount applied to the product
+Profit,float64,Profit or loss generated from the sale

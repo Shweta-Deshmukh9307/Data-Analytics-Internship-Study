@@ -1,0 +1,13 @@
+Quality_Check,Findings,Status
+Total Records,9994,Valid
+Total Columns,21,Valid
+Missing Values,0,No Issue
+Duplicate Records,0,No Issue
+Invalid Order Dates,0,No Issue
+Invalid Ship Dates,0,No Issue
+Negative Quantity,0,No Issue
+Negative Sales,0,No Issue
+Negative Profit,1871,Business Loss - Review
+Zero Quantity,0,No Issue
+Zero Sales,0,No Issue
+Maximum Discount,80%,Unusual Value - Review
